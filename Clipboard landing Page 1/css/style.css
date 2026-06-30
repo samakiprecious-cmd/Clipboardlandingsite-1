@@ -1,0 +1,148 @@
+body{
+	font-family:bai Jamjuree',sans-serif;
+	background:white;
+	color:#4c545d;
+	text-align:center;
+}
+hero{
+	padding:120px 20px;
+	background-image:url("../assets/images/bg-header-desktop.png");
+	background-repeat:no-repeat;
+	background-repeat:no-repeat;
+	background-size:cover;
+}
+.hero img{
+	width:120px;
+	margin:auto;
+	margin-buttom:40px;
+}
+.hero h1{
+	font-size:48px;
+	max-width:700px;
+    margin:auto;
+}
+.hero p{
+	max-width:650px;
+	margin:30px auto;
+	line-height:1.7;
+	color:#9fabb2;
+}
+.buttons{
+	display:flex;
+	justify-content:center;
+	gap:20px;
+}
+.buttons button{
+	padding:15px 35px;
+	border-radius:50px;
+	font-size:18px;
+	color:black;
+	transtion:.3s;
+}
+.ios{
+	background:#26baa7;
+}
+.mac{
+	background:#6173ff;
+}
+.buttons button:hover{
+	opacity:.8;
+}
+.features{
+	padding:100px 20px;
+}
+.features_content{
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	gap:60px;
+}
+.workflow_cards{
+	display:flex;
+	justify-content:center;
+	gap:40px;
+}
+.card{
+	max-width:320px;
+	padding:20px;
+}
+.companies{
+	display:flex;
+	justify-content:space-around;
+	align-text:center;
+	padding:100px 20px;
+}
+.download{
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.download h2{
+    color: #4c545d;
+    margin-bottom: 20px;
+}
+
+.download p{
+    max-width: 650px;
+    margin: 0 auto 40px;
+    color: #9fabb2;
+    line-height: 1.7;
+}
+
+.download .buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.footer{
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	padding:40px;
+	background:#f5f6f8;
+}
+.footer__links{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer__links a{
+    color: #4c545d;
+    text-decoration: none;
+    transition: color .3s;
+}
+
+.footer__links a:hover{
+    color: #26baa4;
+}.footer__social{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer__social a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #fff;
+    transition: background .3s, transform .3s;
+}
+
+.footer__social a:hover{
+    background: #26baa4;
+    transform: translateY(-3px);
+}
+
+.footer__social a img{
+    width: 18px;
+    filter: brightness(0) saturate(100%);
+}
+
+.footer__social a:hover img{
+    filter: brightness(0) invert(1);
+}
